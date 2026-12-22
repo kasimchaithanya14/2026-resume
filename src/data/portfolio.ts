@@ -18,11 +18,11 @@ import {
 import resume from "@/assets/resume.pdf.asset.json";
 
 export const site = {
-  name: "Kasim Chaithanya",
+  name: "KASIM CHAITHANYA",
   tagline: "Building Intelligent Solutions Through AI & Technology.",
   heroText:
     "Exploring Artificial Intelligence, Generative AI, software development and automation. Turning ideas into practical projects through continuous learning and experimentation.",
-  availability: "Open to internships and AI / software opportunities.",
+  availability: "Available for internships, projects, and job roles.",
   intro:
     "I'm a technology enthusiast and developer interested in Artificial Intelligence, Generative AI, software development and automation. I enjoy transforming ideas into practical projects and exploring technologies that solve real-world problems. I continuously learn, experiment and build projects to improve my technical skills.",
   degree: "B.Tech – Computer Science and Engineering",
@@ -31,6 +31,8 @@ export const site = {
   email: "kasimchaithanya14@gmail.com",
   linkedin: "https://www.linkedin.com/in/kasim-chaithanya-876b76335/",
   github: "https://github.com/kasimchaithanya14",
+  githubRepositories: "https://github.com/kasimchaithanya14?tab=repositories",
+  phone: "7729955197",
   // Replace the resume file by uploading a new one; null hides the download.
   resumeUrl: resume.url as string | null,
 };

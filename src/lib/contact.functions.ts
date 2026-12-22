@@ -16,15 +16,5 @@ export const sendContactMessage = createServerFn({ method: "POST" })
     }
     if (trap) return { ok: true }; // a bot: stored, not emailed
 
-    const { notifyOwner } = await import("@lovable.dev/email-js");
-    const result = await notifyOwner(
-      {
-        subject: "New portfolio contact message",
-        text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\n${message}`,
-        replyTo: email,
-      },
-      { apiKey: process.env["LOVABLE_API_KEY"], idempotencyKey: `contact-${id}` },
-    );
-    console.log("owner notification", JSON.stringify(result));
     return { ok: true };
   });

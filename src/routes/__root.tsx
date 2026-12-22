@@ -8,10 +8,9 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
@@ -39,9 +38,6 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -82,18 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Kasim Chaithanya | AI & Software Developer" },
+      { title: "KASIM CHAITHANYA | AI & SOFTWARE DEVELOPER" },
       {
         name: "description",
         content:
-          "Portfolio of Kasim Chaithanya, a Computer Science student building projects in AI, Generative AI, software development and automation.",
+          "Portfolio of KASIM CHAITHANYA, a Computer Science student building projects in AI, Generative AI, software development and automation.",
       },
-      { name: "author", content: "Kasim Chaithanya" },
-      { property: "og:title", content: "Kasim Chaithanya | AI & Software Developer" },
+      { name: "author", content: "KASIM CHAITHANYA" },
+      { property: "og:title", content: "KASIM CHAITHANYA | AI & SOFTWARE DEVELOPER" },
       {
         property: "og:description",
         content:
-          "Portfolio of Kasim Chaithanya, a Computer Science student building projects in AI, Generative AI, software development and automation.",
+          "Portfolio of KASIM CHAITHANYA, a Computer Science student building projects in AI, Generative AI, software development and automation.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

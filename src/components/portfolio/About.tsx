@@ -1,5 +1,4 @@
 import { Check } from "lucide-react";
-import profile from "@/assets/kasim-profile.webp.asset.json";
 import { aboutHighlights, aboutParagraphs, site } from "@/data/portfolio";
 import { Reveal } from "./Reveal";
 import { Section } from "./Section";
@@ -19,8 +18,8 @@ export function About() {
               />
               <div className="relative overflow-hidden rounded-[calc(var(--radius-3xl)-2px)] bg-card">
                 <img
-                  src={profile.url}
-                  alt="Portrait of Kasim Chaithanya"
+                  src="/kasim-profile.png"
+                  alt="Portrait of KASIM CHAITHANYA"
                   width={800}
                   height={800}
                   loading="lazy"

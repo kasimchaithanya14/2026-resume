@@ -11,9 +11,9 @@ import { PageEffects } from "@/components/portfolio/PageEffects";
 import { Projects } from "@/components/portfolio/Projects";
 import { Skills } from "@/components/portfolio/Skills";
 
-const title = "Kasim Chaithanya | AI & Software Developer";
+const title = "KASIM CHAITHANYA | AI & SOFTWARE DEVELOPER";
 const description =
-  "Kasim Chaithanya is a Computer Science and Engineering student in Vijayawada building projects in AI, Generative AI, software development and automation.";
+  "KASIM CHAITHANYA is a Computer Science and Engineering student in Vijayawada building projects in AI, Generative AI, software development and automation.";
 
 // No og:image here: the hero visual is served from a relative address, so hosting supplies the preview.
 export const Route = createFileRoute("/")({

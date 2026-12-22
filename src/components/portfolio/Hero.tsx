@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, ChevronDown, Download, Mail, MapPin } from "lucide-react";
-import heroCore from "@/assets/hero-core.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { site } from "@/data/portfolio";
 import { SocialLinks } from "./SocialLinks";
@@ -52,10 +51,10 @@ export function Hero() {
           </p>
           <h1 className="mt-6 text-[2.5rem] font-extrabold uppercase leading-[0.95] text-foreground sm:text-6xl xl:text-7xl">
             <span className="hero-rise block" style={delay(200)}>
-              Kasim
+              KASIM
             </span>
             <span className="hero-rise block text-primary-glow" style={delay(320)}>
-              Chaithanya
+              CHAITHANYA
             </span>
           </h1>
           <p
@@ -83,7 +82,7 @@ export function Hero() {
             </Button>
             {site.resumeUrl ? (
               <Button asChild size="lg" variant="outline" className="h-11 rounded-full bg-transparent px-5">
-                <a href={site.resumeUrl} download="Kasim-Chaithanya-Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <a href={site.resumeUrl} download="KASIM-CHAITHANYA-Resume.pdf" target="_blank" rel="noopener noreferrer">
                   <Download /> Download Resume
                 </a>
               </Button>
@@ -119,15 +118,49 @@ export function Hero() {
             <span className="absolute -bottom-1 left-1/4 size-2 rounded-full bg-primary" />
           </div>
           <div ref={visual} className="relative size-full transition-transform duration-300 ease-out">
-            <img
-              src={heroCore.url}
-              alt=""
-              width={1254}
-              height={1254}
-              fetchPriority="high"
-              decoding="async"
-              className="hero-visual animate-float-slow size-full object-contain"
-            />
+            <div className="hero-object absolute inset-0 flex items-center justify-center">
+              <svg
+                className="geometric-emblem"
+                viewBox="0 0 320 320"
+                role="img"
+                aria-label="Geometric emblem"
+              >
+                <circle className="emblem-aura" cx="160" cy="160" r="142" />
+                <circle className="emblem-ring" cx="160" cy="160" r="116" />
+                <circle className="emblem-ring-outer" cx="160" cy="160" r="132" />
+                <circle className="emblem-ring-inner" cx="160" cy="160" r="92" />
+                <g className="emblem-rays">
+                  <line x1="160" y1="28" x2="160" y2="48" />
+                  <line x1="160" y1="272" x2="160" y2="292" />
+                  <line x1="28" y1="160" x2="48" y2="160" />
+                  <line x1="272" y1="160" x2="292" y2="160" />
+                  <line x1="67" y1="67" x2="81" y2="81" />
+                  <line x1="239" y1="239" x2="253" y2="253" />
+                  <line x1="253" y1="67" x2="239" y2="81" />
+                  <line x1="67" y1="253" x2="81" y2="239" />
+                </g>
+                <polygon
+                  className="emblem-line"
+                  points="160,46 259,217 61,217"
+                />
+                <polygon
+                  className="emblem-line"
+                  points="160,274 61,103 259,103"
+                />
+                <polygon
+                  className="emblem-line"
+                  points="160,88 223,222 97,222"
+                />
+                <polygon
+                  className="emblem-core"
+                  points="160,126 191,180 129,180"
+                />
+                <circle className="emblem-dot" cx="160" cy="160" r="10" />
+                <circle className="emblem-node" cx="160" cy="46" r="6" />
+                <circle className="emblem-node" cx="259" cy="217" r="6" />
+                <circle className="emblem-node" cx="61" cy="217" r="6" />
+              </svg>
+            </div>
           </div>
         </div>
       </div>
