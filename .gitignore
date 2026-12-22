@@ -18,6 +18,8 @@ dist-ssr
 .env
 .env.*
 !.env.example
+.vercel
+node_modules/.nitro
 
 # Wrangler / Cloudflare
 .wrangler/
